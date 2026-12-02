@@ -1,0 +1,12 @@
+let mm v = match v with
+  case 1 :: 2 :: [x] then
+    println x;
+    "matched!"
+  case `List x :: 2 :: xs then
+    print x;
+    print xs;
+    "tagges"
+  case _ then
+    "wildcard"
+
+println mm `List [1; 2;3]
